@@ -1,6 +1,14 @@
 [package]
 name = "json-editor-tui"
+description = "A console program that allows you to create and edit json."
 version = "0.1.0"
 edition = "2024"
+repository = "https://github.com/theVeenrocks/json-editor-tui"
+authors = ["Vlad Korneev <veenrok@veenrok.com>"]
+readme = "README.md"
+license-file = "LICENSE"
+keywords = ["json", "editor", "console"]
+categories = ["development-tools", "user-interfaces"]
+
 
 [dependencies]
