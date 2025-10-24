@@ -1,5 +1,12 @@
-# Git Flow Repository
+# Json editor tui
 
-This repository is using git-flow with the following branches:
-- main: Production releases
-- develop: Development
+A console program that allows you to create and edit json.
+
+## Features
+
+- Create new json
+- Save changes to json
+
+## Inspirations
+
+- [Json-editor](https://ratatui.rs/tutorials/json-editor/)
